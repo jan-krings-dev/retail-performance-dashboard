@@ -169,16 +169,3 @@ jan krings
 jankrings.data@gmail.com  
 linkedin.com/in/jan-krings-3bb081323  
 github.com/jan-krings-dev
-
-
-
-
-Struktur:
-Business Problem
-Vorgehen
-Ergebnis
-Impact
-
-„What would a manager do with this?“
-konkrete Use Cases
-klarer Einstieg („In 30 Sekunden verstehen“ ist gut → weiter ausbauen)
